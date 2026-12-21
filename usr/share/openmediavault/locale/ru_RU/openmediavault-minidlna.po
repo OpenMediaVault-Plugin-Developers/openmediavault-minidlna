@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-minidlna\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:24+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2013-10-28 14:44+0000\n"
 "Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2019,2023\n"
 "Language-Team: Russian (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-minidlna/language/ru/)\n"
@@ -43,16 +43,19 @@ msgid "Create"
 msgstr "Создать"
 
 msgid "Created share."
-msgstr "Создан общий ресурс."
+msgstr "Общий ресурс создан."
+
+msgid "Date & Time"
+msgstr "Дата и время"
 
 msgid "Debug"
-msgstr "Отладить"
+msgstr "Отладка"
 
 msgid "Edit"
 msgstr "Изменить"
 
 msgid "Edit share."
-msgstr "Изменить общий ресурс."
+msgstr "Изменение общего ресурса."
 
 msgid "Enable"
 msgstr "Включить"
@@ -67,7 +70,7 @@ msgid "Extra options"
 msgstr "Дополнительные параметры"
 
 msgid "Fatal"
-msgstr "Недоступен"
+msgstr "Критическая ошибка"
 
 msgid "Images"
 msgstr "Изображения"
@@ -102,7 +105,7 @@ msgid "Name"
 msgstr "Имя"
 
 msgid "Off"
-msgstr "Отключить"
+msgstr "Отключено"
 
 msgid "Pictures"
 msgstr "Изображения"
@@ -111,7 +114,7 @@ msgid "Port"
 msgstr "Порт"
 
 msgid "Rescan"
-msgstr "Повторное сканирование"
+msgstr "Повторить сканирование"
 
 msgid "Root Container"
 msgstr "Корневой контейнер"
@@ -120,16 +123,16 @@ msgid "Settings"
 msgstr "Настройки"
 
 msgid "Shared folder"
-msgstr "Общая папка"
+msgstr "Общий каталог"
 
 msgid "Shares"
-msgstr "Общие"
+msgstr "Общие ресурсы"
 
 msgid "Standard"
-msgstr "Стандарт"
+msgstr "Стандартный"
 
 msgid "Starting rescan ..."
-msgstr "Запуск повторного сканирования ..."
+msgstr "Запуск повторного сканирования…"
 
 msgid "Strict DLNA"
 msgstr "Строгий DLNA"
@@ -141,7 +144,7 @@ msgid "The location of media files."
 msgstr "Расположение медиафайлов."
 
 msgid "The name the service will advertise to clients"
-msgstr "Имя, которое сервис будет рекламировать клиентам"
+msgstr "Имя, под которым служба будет видна клиентам"
 
 msgid "TiVo support"
 msgstr "Поддержка TiVo"
@@ -150,7 +153,7 @@ msgid "Video"
 msgstr "Видео"
 
 msgid "Warn"
-msgstr "Предупреждения"
+msgstr "Предупреждение"
 
 msgid "Wide links"
 msgstr "Широкие ссылки"

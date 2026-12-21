@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: openmediavault-minidlna\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 01:24+0000\n"
+"POT-Creation-Date: 2026-11-29 23:41+0000\n"
 "PO-Revision-Date: 2013-10-28 14:44+0000\n"
 "Last-Translator: Axel Cantenys, 2017,2023\n"
 "Language-Team: French (http://app.transifex.com/openmediavault-plugin-developers/openmediavault-minidlna/language/fr/)\n"
@@ -44,6 +44,9 @@ msgstr "Créer"
 
 msgid "Created share."
 msgstr "Partage créé."
+
+msgid "Date & Time"
+msgstr ""
 
 msgid "Debug"
 msgstr "Débogage"
